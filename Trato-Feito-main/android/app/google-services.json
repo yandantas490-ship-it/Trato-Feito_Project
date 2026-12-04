@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "760273047728",
+    "project_id": "trato-feitoapp",
+    "storage_bucket": "trato-feitoapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760273047728:android:a68428602b89894801eb75",
+        "android_client_info": {
+          "package_name": "com.example.market_place_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBH1WzPPd7BW2pEcvbTaZdV8XE4Dl05bd4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
